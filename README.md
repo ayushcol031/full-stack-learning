@@ -1,21 +1,16 @@
 # full-stack-learning
 My Full Stack Web Development Learning Journey and Projects.
-# Full Stack Learning
+# Single Page CV
 
-My Full Stack Web Development Learning Journey and Projects.
-
-## About Project
-This is my first HTML CV website.
+My first HTML CV project.
 
 ## Technologies Used
 - HTML
-- CSS (Coming Soon)
-- JavaScript (Coming Soon)
 
-## Live Project URL
+## Project URL
 
-https://ayushcol031.github.io/full-stack-learning/
+https://roadmap.sh/projects/single-page-cv
 
-## How to Run
-1. Download the repository.
-2. Open index.html in your browser.
+## GitHub Repository
+
+https://github.com/ayushcol031/full-stack-learning
